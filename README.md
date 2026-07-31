@@ -24,6 +24,11 @@ pip install timm==0.4.12
 pip install -r requirements.txt
 ```
 
+## Acknowledgement
+
+The code base is built with [ultralytics](https://github.com/ultralytics/ultralytics)
+Thanks for the great implementations!
+
 ## License
 This project is licensed under the **Apache License 2.0**.
 See the [LICENSE](LICENSE) file for more details.
